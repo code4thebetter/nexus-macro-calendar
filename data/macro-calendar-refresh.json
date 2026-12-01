@@ -1,14 +1,14 @@
 {
   "schema": "NEXUS_MACRO_CALENDAR_REFRESH_1",
   "status": "SUCCESS",
-  "started_at": "2026-11-30T20:16:00.827Z",
-  "completed_at": "2026-11-30T20:16:01.809Z",
+  "started_at": "2026-12-01T08:58:36.069Z",
+  "completed_at": "2026-12-01T08:58:36.569Z",
   "run": {
-    "id": "46504202869",
+    "id": "46611903139",
     "attempt": "1",
-    "source_commit": "4ba48bd8e597f2a9592e392e639b02a5e312f418"
+    "source_commit": "4af86cbf1bf464fbc7d8b4ee0824d085cabdd264"
   },
-  "scope_day": "2026-11-30",
+  "scope_day": "2026-12-01",
   "timezone": "America/New_York",
   "sources": {
     "FED": {
@@ -28,10 +28,10 @@
   "source_checks": [
     {
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "started_at": "2026-11-30T20:16:00.842Z",
-      "collected_at": "2026-11-30T20:16:01.177Z",
+      "started_at": "2026-12-01T08:58:36.081Z",
+      "collected_at": "2026-12-01T08:58:36.376Z",
       "status": 200,
-      "body_sha256": "EC092F3ABC7EEC21AD20FF4E6B642A057DFF2E6597C13C893007ED9C95FB11F7",
+      "body_sha256": "6FA1E7FF68DC7DC13297CEBEABB9D9868316C631637D19E42FEB16B995AE5B96",
       "headers": {
         "etag": null,
         "last_modified": "Wed, 18 Nov 2026 19:00:32 GMT"
@@ -41,8 +41,8 @@
     },
     {
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "started_at": "2026-11-30T20:16:01.192Z",
-      "collected_at": "2026-11-30T20:16:01.365Z",
+      "started_at": "2026-12-01T08:58:36.384Z",
+      "collected_at": "2026-12-01T08:58:36.465Z",
       "status": 200,
       "body_sha256": "92A350111ACE106DEAAB5584E4084366BD367B594A0D0BAD116008D82D63E501",
       "headers": {
@@ -54,50 +54,50 @@
     },
     {
       "url": "https://www.bea.gov/news/schedule",
-      "started_at": "2026-11-30T20:16:01.367Z",
-      "collected_at": "2026-11-30T20:16:01.585Z",
+      "started_at": "2026-12-01T08:58:36.467Z",
+      "collected_at": "2026-12-01T08:58:36.520Z",
       "status": 200,
-      "body_sha256": "23F6133F5071E7983188FFE7AB52FD13867C6E4355999F4B7804602B5C0F9079",
+      "body_sha256": "314CA44565593B2F65FBC7A9479BAAE963FDC82B2AF3368BD0ACC33209A9DEC3",
       "headers": {
-        "etag": "\"1796069297\"",
-        "last_modified": "Mon, 30 Nov 2026 20:08:17 GMT"
+        "etag": "\"1796074497\"",
+        "last_modified": "Mon, 30 Nov 2026 21:34:57 GMT"
       },
       "error": null,
       "body_bytes": 66479
     },
     {
-      "url": "https://www.bls.gov/schedule/2026/11_sched_list.htm",
-      "started_at": "2026-11-30T20:16:01.588Z",
-      "collected_at": "2026-11-30T20:16:01.741Z",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "started_at": "2026-12-01T08:58:36.522Z",
+      "collected_at": "2026-12-01T08:58:36.541Z",
       "status": 200,
-      "body_sha256": "E577B4F2FE76CC5ACB50D59818ADB472FBC90EAFF7A1AB8CBFB045F42199AE3F",
+      "body_sha256": "FE38199AB59F224889E0E7EC90CC316DB0595A0459C3F5D962852EFC649536E5",
       "headers": {
         "etag": null,
         "last_modified": null
       },
       "error": null,
-      "body_bytes": 57129
+      "body_bytes": 57692
     },
     {
-      "url": "https://www.federalreserve.gov/newsevents/2026-november.htm",
-      "started_at": "2026-11-30T20:16:01.741Z",
-      "collected_at": "2026-11-30T20:16:01.807Z",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "started_at": "2026-12-01T08:58:36.541Z",
+      "collected_at": "2026-12-01T08:58:36.568Z",
       "status": 200,
-      "body_sha256": "167E2C59218651DAC8FA8FFD1E580F23BA7F219799F4725C120E3E542234D5A0",
+      "body_sha256": "EC8408774AA5B6969BE8BC4EBCE6080EE9BEC9DB508018E60789303CDE74700E",
       "headers": {
         "etag": null,
-        "last_modified": "Tue, 24 Nov 2026 14:30:14 GMT"
+        "last_modified": "Wed, 25 Nov 2026 19:48:14 GMT"
       },
       "error": null,
-      "body_bytes": 116752
+      "body_bytes": 95019
     }
   ],
   "coverage": {
     "kind": "OFFICIAL_MONTHLY_SCOPE_PENDING_CONSUMER_VALIDATION",
-    "from_day": "2026-11-01",
-    "until_day": "2026-12-01",
+    "from_day": "2026-12-01",
+    "until_day": "2027-01-01",
     "timezone": "America/New_York"
   },
   "calendar_sha256": "5B3BFF69C05846B4D6BE3BAC7C2A83D4AEF3B095ED49E16651A4F501C5234F0D",
-  "snapshot_sha256": "275B763FD394EDFC482B8BBCAC1363F31518E6A4F4928E52E4319795438C93F9"
+  "snapshot_sha256": "B4242DA457FE7BD544A0DEE49CDA3055C31E71A0F7D5C9991B29626F35D53E84"
 }
