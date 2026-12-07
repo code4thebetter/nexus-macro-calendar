@@ -1,12 +1,12 @@
 {
   "schema": "NEXUS_MACRO_CALENDAR_REFRESH_1",
   "status": "SUCCESS",
-  "started_at": "2026-12-06T16:23:53.646Z",
-  "completed_at": "2026-12-06T16:23:54.917Z",
+  "started_at": "2026-12-07T01:14:17.022Z",
+  "completed_at": "2026-12-07T01:14:18.076Z",
   "run": {
-    "id": "47672757524",
+    "id": "47727668438",
     "attempt": "1",
-    "source_commit": "4135d643bea5ecef5e72bbc1005b6b9d7ef9ef38"
+    "source_commit": "baeba2eb75655309f92b882da858b0f7e0fbdc11"
   },
   "scope_day": "2026-12-06",
   "timezone": "America/New_York",
@@ -28,10 +28,10 @@
   "source_checks": [
     {
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "started_at": "2026-12-06T16:23:53.656Z",
-      "collected_at": "2026-12-06T16:23:53.877Z",
+      "started_at": "2026-12-07T01:14:17.034Z",
+      "collected_at": "2026-12-07T01:14:17.321Z",
       "status": 200,
-      "body_sha256": "0F09A98B8D6D6B48F65EBBD677B27CE57E7A4D7FD3ADB285E9721613ACE21717",
+      "body_sha256": "E9FF79EE39FBB53E07ED6E3C5295B8831AA7F59FD353577AD8D0D409471ECE07",
       "headers": {
         "etag": null,
         "last_modified": "Wed, 18 Nov 2026 19:00:32 GMT"
@@ -41,8 +41,8 @@
     },
     {
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "started_at": "2026-12-06T16:23:53.882Z",
-      "collected_at": "2026-12-06T16:23:54.109Z",
+      "started_at": "2026-12-07T01:14:17.334Z",
+      "collected_at": "2026-12-07T01:14:17.464Z",
       "status": 200,
       "body_sha256": "92A350111ACE106DEAAB5584E4084366BD367B594A0D0BAD116008D82D63E501",
       "headers": {
@@ -54,21 +54,21 @@
     },
     {
       "url": "https://www.bea.gov/news/schedule",
-      "started_at": "2026-12-06T16:23:54.111Z",
-      "collected_at": "2026-12-06T16:23:54.619Z",
+      "started_at": "2026-12-07T01:14:17.466Z",
+      "collected_at": "2026-12-07T01:14:17.894Z",
       "status": 200,
-      "body_sha256": "DCF18DD6BF2569B5E90417B2CC1EAD5D1447891BF84CF9F0F16E94CDB9BDEC44",
+      "body_sha256": "10211C6F0519107788199089BCFF1D384948C92F7F4313F640BB4C95821E52BD",
       "headers": {
-        "etag": "\"1796562030\"",
-        "last_modified": "Sun, 06 Dec 2026 13:00:30 GMT"
+        "etag": "\"1796590813\"",
+        "last_modified": "Sun, 06 Dec 2026 21:00:13 GMT"
       },
       "error": null,
       "body_bytes": 65741
     },
     {
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "started_at": "2026-12-06T16:23:54.621Z",
-      "collected_at": "2026-12-06T16:23:54.807Z",
+      "started_at": "2026-12-07T01:14:17.897Z",
+      "collected_at": "2026-12-07T01:14:17.973Z",
       "status": 200,
       "body_sha256": "FE38199AB59F224889E0E7EC90CC316DB0595A0459C3F5D962852EFC649536E5",
       "headers": {
@@ -80,10 +80,10 @@
     },
     {
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "started_at": "2026-12-06T16:23:54.807Z",
-      "collected_at": "2026-12-06T16:23:54.915Z",
+      "started_at": "2026-12-07T01:14:17.973Z",
+      "collected_at": "2026-12-07T01:14:18.074Z",
       "status": 200,
-      "body_sha256": "EDFF06C0AFD77AB26B0BB171CC0AE9A23764EB0A3BABB4118EFE13FF33F7A8CB",
+      "body_sha256": "4A60AD913435C75D81C2D95ABD7DEEA9FA96B4BDE52259EC342467F2469D7B08",
       "headers": {
         "etag": null,
         "last_modified": "Thu, 03 Dec 2026 21:30:13 GMT"
@@ -99,5 +99,5 @@
     "timezone": "America/New_York"
   },
   "calendar_sha256": "5B3BFF69C05846B4D6BE3BAC7C2A83D4AEF3B095ED49E16651A4F501C5234F0D",
-  "snapshot_sha256": "87B2AD6F43F0171404C38017319F782B9B8F165F942D10D05E7ABC27542DABA8"
+  "snapshot_sha256": "7A7392EE819C63E45A93A400E57CE0421C94FCC84E28F14398CA68320AE43EBA"
 }
