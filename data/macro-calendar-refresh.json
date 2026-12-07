@@ -1,14 +1,14 @@
 {
   "schema": "NEXUS_MACRO_CALENDAR_REFRESH_1",
   "status": "SUCCESS",
-  "started_at": "2026-12-07T01:14:17.022Z",
-  "completed_at": "2026-12-07T01:14:18.076Z",
+  "started_at": "2026-12-07T20:47:29.592Z",
+  "completed_at": "2026-12-07T20:47:29.995Z",
   "run": {
-    "id": "47727668438",
+    "id": "47915434141",
     "attempt": "1",
-    "source_commit": "baeba2eb75655309f92b882da858b0f7e0fbdc11"
+    "source_commit": "02d8d647b6339a2495d9ce1898b9d60e34b2f207"
   },
-  "scope_day": "2026-12-06",
+  "scope_day": "2026-12-07",
   "timezone": "America/New_York",
   "sources": {
     "FED": {
@@ -28,10 +28,10 @@
   "source_checks": [
     {
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "started_at": "2026-12-07T01:14:17.034Z",
-      "collected_at": "2026-12-07T01:14:17.321Z",
+      "started_at": "2026-12-07T20:47:29.607Z",
+      "collected_at": "2026-12-07T20:47:29.753Z",
       "status": 200,
-      "body_sha256": "E9FF79EE39FBB53E07ED6E3C5295B8831AA7F59FD353577AD8D0D409471ECE07",
+      "body_sha256": "F6AF5F47859A7D64B603C14B02D9A328A08F5AA1FA3D43E01DB2AC2003C0E1FC",
       "headers": {
         "etag": null,
         "last_modified": "Wed, 18 Nov 2026 19:00:32 GMT"
@@ -41,8 +41,8 @@
     },
     {
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "started_at": "2026-12-07T01:14:17.334Z",
-      "collected_at": "2026-12-07T01:14:17.464Z",
+      "started_at": "2026-12-07T20:47:29.768Z",
+      "collected_at": "2026-12-07T20:47:29.827Z",
       "status": 200,
       "body_sha256": "92A350111ACE106DEAAB5584E4084366BD367B594A0D0BAD116008D82D63E501",
       "headers": {
@@ -54,42 +54,42 @@
     },
     {
       "url": "https://www.bea.gov/news/schedule",
-      "started_at": "2026-12-07T01:14:17.466Z",
-      "collected_at": "2026-12-07T01:14:17.894Z",
+      "started_at": "2026-12-07T20:47:29.830Z",
+      "collected_at": "2026-12-07T20:47:29.917Z",
       "status": 200,
-      "body_sha256": "10211C6F0519107788199089BCFF1D384948C92F7F4313F640BB4C95821E52BD",
+      "body_sha256": "1C2E25455674248343821C427866AAA65C16F912A97DFEB49B94A81B01B393DF",
       "headers": {
-        "etag": "\"1796590813\"",
-        "last_modified": "Sun, 06 Dec 2026 21:00:13 GMT"
+        "etag": "\"1796656745\"",
+        "last_modified": "Mon, 07 Dec 2026 15:19:05 GMT"
       },
       "error": null,
       "body_bytes": 65741
     },
     {
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "started_at": "2026-12-07T01:14:17.897Z",
-      "collected_at": "2026-12-07T01:14:17.973Z",
+      "started_at": "2026-12-07T20:47:29.920Z",
+      "collected_at": "2026-12-07T20:47:29.956Z",
       "status": 200,
-      "body_sha256": "FE38199AB59F224889E0E7EC90CC316DB0595A0459C3F5D962852EFC649536E5",
+      "body_sha256": "A7FF2B0FD9C9414B0E87656F4DCD8E9BFDE4D61B0C9879652790CB153D4B5E51",
       "headers": {
         "etag": null,
         "last_modified": null
       },
       "error": null,
-      "body_bytes": 57692
+      "body_bytes": 57966
     },
     {
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "started_at": "2026-12-07T01:14:17.973Z",
-      "collected_at": "2026-12-07T01:14:18.074Z",
+      "started_at": "2026-12-07T20:47:29.957Z",
+      "collected_at": "2026-12-07T20:47:29.993Z",
       "status": 200,
-      "body_sha256": "4A60AD913435C75D81C2D95ABD7DEEA9FA96B4BDE52259EC342467F2469D7B08",
+      "body_sha256": "8940B8E2B37654B81BAF8F933EE77AF74242A5624A0CBFA53EFA3724F151D898",
       "headers": {
         "etag": null,
-        "last_modified": "Thu, 03 Dec 2026 21:30:13 GMT"
+        "last_modified": "Mon, 07 Dec 2026 16:48:14 GMT"
       },
       "error": null,
-      "body_bytes": 98169
+      "body_bytes": 99624
     }
   ],
   "coverage": {
@@ -99,5 +99,5 @@
     "timezone": "America/New_York"
   },
   "calendar_sha256": "5B3BFF69C05846B4D6BE3BAC7C2A83D4AEF3B095ED49E16651A4F501C5234F0D",
-  "snapshot_sha256": "7A7392EE819C63E45A93A400E57CE0421C94FCC84E28F14398CA68320AE43EBA"
+  "snapshot_sha256": "5F4DE956DF2AFB4D17517C2575E36AFB5C6BDF7ABE696DB24552269954E8850E"
 }
