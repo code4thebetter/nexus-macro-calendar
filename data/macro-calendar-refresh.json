@@ -1,14 +1,14 @@
 {
   "schema": "NEXUS_MACRO_CALENDAR_REFRESH_1",
   "status": "FAILED",
-  "started_at": "2026-12-23T23:44:09.651Z",
-  "completed_at": "2026-12-23T23:44:10.058Z",
+  "started_at": "2026-12-24T14:51:51.276Z",
+  "completed_at": "2026-12-24T14:51:51.650Z",
   "run": {
-    "id": "51466203741",
+    "id": "51608650624",
     "attempt": "1",
-    "source_commit": "ba2ca6f0ba502a064ce668f1b3ef1827093e9cfd"
+    "source_commit": "9fb20b898c941e28896d912b465d64cdd3c069ba"
   },
-  "scope_day": "2026-12-23",
+  "scope_day": "2026-12-24",
   "timezone": "America/New_York",
   "failed_stage": "BEA",
   "reason": "COLLECTOR_OR_PARSER_FAILED",
@@ -29,10 +29,10 @@
   "source_checks": [
     {
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "started_at": "2026-12-23T23:44:09.662Z",
-      "collected_at": "2026-12-23T23:44:09.911Z",
+      "started_at": "2026-12-24T14:51:51.290Z",
+      "collected_at": "2026-12-24T14:51:51.423Z",
       "status": 200,
-      "body_sha256": "E98FBE4ED63424802C9CD082878270FB2CBB519D1E2AD2EE3C8E096BB9E09091",
+      "body_sha256": "F0DFF2F3CF08DC9DC72D657267408F12ADBCB7B2D87126BB33A99CB7B67C51FD",
       "headers": {
         "etag": null,
         "last_modified": "Thu, 10 Dec 2026 13:54:30 GMT"
@@ -42,8 +42,8 @@
     },
     {
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "started_at": "2026-12-23T23:44:09.920Z",
-      "collected_at": "2026-12-23T23:44:09.991Z",
+      "started_at": "2026-12-24T14:51:51.433Z",
+      "collected_at": "2026-12-24T14:51:51.506Z",
       "status": 200,
       "body_sha256": "92A350111ACE106DEAAB5584E4084366BD367B594A0D0BAD116008D82D63E501",
       "headers": {
@@ -55,13 +55,13 @@
     },
     {
       "url": "https://www.bea.gov/news/schedule",
-      "started_at": "2026-12-23T23:44:09.993Z",
-      "collected_at": "2026-12-23T23:44:10.057Z",
+      "started_at": "2026-12-24T14:51:51.508Z",
+      "collected_at": "2026-12-24T14:51:51.649Z",
       "status": 200,
-      "body_sha256": "FBB1879E5FFEC4F16C62BAFB6BB134AA1B5DD438B65E2571697106FFFA1A1DB5",
+      "body_sha256": "9E623B246C81141C667A72591AFC0FC09758DA6FE95F76396911EC29321428EB",
       "headers": {
-        "etag": "\"1798059629\"",
-        "last_modified": "Wed, 23 Dec 2026 21:00:29 GMT"
+        "etag": "\"1798117208\"",
+        "last_modified": "Thu, 24 Dec 2026 13:00:08 GMT"
       },
       "error": null,
       "body_bytes": 62455
